@@ -1,0 +1,6 @@
+upstream/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/extra_downloads/

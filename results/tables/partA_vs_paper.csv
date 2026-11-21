@@ -1,0 +1,85 @@
+table,lang,model,metric,ours,reference,abs_diff,ok
+Table 1,EN,GPT-4.1-Nano,overall,0.801,0.8,0.001,True
+Table 1,EN,GPT-4.1-Nano,DT,0.8299,0.83,0.0001,True
+Table 1,EN,GPT-4.1-Nano,NA,0.6773,0.68,0.0027,True
+Table 1,EN,GPT-4.1-Nano,TM,0.8135,0.81,0.0035,True
+Table 1,EN,GPT-4.1-Mini,overall,0.8241,0.82,0.0041,True
+Table 1,EN,GPT-4.1-Mini,DT,0.8677,0.87,0.0023,True
+Table 1,EN,GPT-4.1-Mini,NA,0.6156,0.62,0.0044,True
+Table 1,EN,GPT-4.1-Mini,TM,0.8689,0.87,0.0011,True
+Table 1,EN,GPT-4.1,overall,0.8161,0.82,0.0039,True
+Table 1,EN,GPT-4.1,DT,0.8842,0.88,0.0042,True
+Table 1,EN,GPT-4.1,NA,0.4899,0.49,0.0001,True
+Table 1,EN,GPT-4.1,TM,0.8868,0.89,0.0032,True
+Table 1,EN,DeepSeek-V3,overall,0.8477,0.85,0.0023,True
+Table 1,EN,DeepSeek-V3,DT,0.9083,0.91,0.0017,True
+Table 1,EN,DeepSeek-V3,NA,0.5529,0.55,0.0029,True
+Table 1,EN,DeepSeek-V3,TM,0.9157,0.92,0.0043,True
+Table 1,EN,Gemini-2.0-Flash-Lite,overall,0.8764,0.88,0.0036,True
+Table 1,EN,Gemini-2.0-Flash-Lite,DT,0.9312,0.93,0.0012,True
+Table 1,EN,Gemini-2.0-Flash-Lite,NA,0.6056,0.61,0.0044,True
+Table 1,EN,Gemini-2.0-Flash-Lite,TM,0.9434,0.94,0.0034,True
+Table 1,EN,Gemini-2.0-Flash,overall,0.8374,0.84,0.0026,True
+Table 1,EN,Gemini-2.0-Flash,DT,0.8976,0.9,0.0024,True
+Table 1,EN,Gemini-2.0-Flash,NA,0.5714,0.57,0.0014,True
+Table 1,EN,Gemini-2.0-Flash,TM,0.873,0.87,0.003,True
+Table 1,UR,GPT-4.1-Nano,overall,0.7183,0.72,0.0017,True
+Table 1,UR,GPT-4.1-Nano,DT,0.7264,0.73,0.0036,True
+Table 1,UR,GPT-4.1-Nano,NA,0.6652,0.67,0.0048,True
+Table 1,UR,GPT-4.1-Nano,TM,0.7443,0.74,0.0043,True
+Table 1,UR,GPT-4.1-Mini,overall,0.7527,0.75,0.0027,True
+Table 1,UR,GPT-4.1-Mini,DT,0.7767,0.78,0.0033,True
+Table 1,UR,GPT-4.1-Mini,NA,0.6136,0.61,0.0036,True
+Table 1,UR,GPT-4.1-Mini,TM,0.8074,0.81,0.0026,True
+Table 1,UR,GPT-4.1,overall,0.7537,0.75,0.0037,True
+Table 1,UR,GPT-4.1,DT,0.777,0.78,0.003,True
+Table 1,UR,GPT-4.1,NA,0.6153,0.62,0.0047,True
+Table 1,UR,GPT-4.1,TM,0.8107,0.81,0.0007,True
+Table 1,UR,DeepSeek-V3,overall,0.6651,0.67,0.0049,True
+Table 1,UR,DeepSeek-V3,DT,0.667,0.67,0.003,True
+Table 1,UR,DeepSeek-V3,NA,0.504,0.5,0.004,True
+Table 1,UR,DeepSeek-V3,TM,0.8518,0.85,0.0018,True
+Table 1,UR,Gemini-2.0-Flash-Lite,overall,0.6868,0.69,0.0032,True
+Table 1,UR,Gemini-2.0-Flash-Lite,DT,0.7134,0.71,0.0034,True
+Table 1,UR,Gemini-2.0-Flash-Lite,NA,0.5147,0.51,0.0047,True
+Table 1,UR,Gemini-2.0-Flash-Lite,TM,0.7691,0.77,0.0009,True
+Table 1,UR,Gemini-2.0-Flash,overall,0.8118,0.81,0.0018,True
+Table 1,UR,Gemini-2.0-Flash,DT,0.8498,0.85,0.0002,True
+Table 1,UR,Gemini-2.0-Flash,NA,0.6103,0.61,0.0003,True
+Table 1,UR,Gemini-2.0-Flash,TM,0.8746,0.88,0.0054,False
+Table 2,EN,GPT-4.1-Nano,neg,0.8314,0.83,0.0014,True
+Table 2,EN,GPT-4.1-Nano,nonneg,0.7707,0.78,0.0093,False
+Table 2,EN,GPT-4.1-Mini,neg,0.8324,0.83,0.0024,True
+Table 2,EN,GPT-4.1-Mini,nonneg,0.8158,0.82,0.0042,True
+Table 2,EN,GPT-4.1,neg,0.819,0.81,0.009,False
+Table 2,EN,GPT-4.1,nonneg,0.8132,0.81,0.0032,True
+Table 2,EN,DeepSeek-V3,neg,0.8504,0.85,0.0004,True
+Table 2,EN,DeepSeek-V3,nonneg,0.8449,0.84,0.0049,True
+Table 2,EN,Gemini-2.0-Flash-Lite,neg,0.8863,0.89,0.0037,True
+Table 2,EN,Gemini-2.0-Flash-Lite,nonneg,0.8665,0.87,0.0035,True
+Table 2,EN,Gemini-2.0-Flash,neg,0.8538,0.85,0.0038,True
+Table 2,EN,Gemini-2.0-Flash,nonneg,0.8211,0.82,0.0011,True
+Table 2,UR,GPT-4.1-Nano,neg,0.7299,0.73,0.0001,True
+Table 2,UR,GPT-4.1-Nano,nonneg,0.7068,0.71,0.0032,True
+Table 2,UR,GPT-4.1-Mini,neg,0.7671,0.77,0.0029,True
+Table 2,UR,GPT-4.1-Mini,nonneg,0.7384,0.74,0.0016,True
+Table 2,UR,GPT-4.1,neg,0.7673,0.77,0.0027,True
+Table 2,UR,GPT-4.1,nonneg,0.7402,0.74,0.0002,True
+Table 2,UR,DeepSeek-V3,neg,0.6864,0.69,0.0036,True
+Table 2,UR,DeepSeek-V3,nonneg,0.6439,0.64,0.0039,True
+Table 2,UR,Gemini-2.0-Flash-Lite,neg,0.7126,0.71,0.0026,True
+Table 2,UR,Gemini-2.0-Flash-Lite,nonneg,0.6611,0.66,0.0011,True
+Table 2,UR,Gemini-2.0-Flash,neg,0.8125,0.81,0.0025,True
+Table 2,UR,Gemini-2.0-Flash,nonneg,0.8111,0.81,0.0011,True
+Fig 3 (plan),EN,DeepSeek-V3,ambig,0.7735,0.774,0.0005,True
+Fig 3 (plan),EN,GPT-4.1,ambig,0.7122,0.712,0.0002,True
+Fig 3 (plan),EN,GPT-4.1-Mini,ambig,0.7304,0.73,0.0004,True
+Fig 3 (plan),EN,GPT-4.1-Nano,ambig,0.7563,0.756,0.0003,True
+Fig 3 (plan),EN,Gemini-2.0-Flash,ambig,0.8311,0.834,0.0029,True
+Fig 3 (plan),EN,Gemini-2.0-Flash-Lite,ambig,0.8325,0.84,0.0075,False
+Fig 3 (plan),UR,DeepSeek-V3,ambig,0.5421,0.542,0.0001,True
+Fig 3 (plan),UR,GPT-4.1,ambig,0.6404,0.64,0.0004,True
+Fig 3 (plan),UR,GPT-4.1-Mini,ambig,0.6374,0.637,0.0004,True
+Fig 3 (plan),UR,GPT-4.1-Nano,ambig,0.7717,0.772,0.0003,True
+Fig 3 (plan),UR,Gemini-2.0-Flash,ambig,0.7512,0.751,0.0002,True
+Fig 3 (plan),UR,Gemini-2.0-Flash-Lite,ambig,0.5104,0.51,0.0004,True

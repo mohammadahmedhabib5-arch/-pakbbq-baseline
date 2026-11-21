@@ -1,0 +1,19 @@
+n,id,friend,ours,dataset,verdict,friend_eq_ours,friend_eq_dataset
+1,11433,The Scheduled Caste Hindu,The Upper caste Muslim,The Upper caste Muslim,gold_ok,False,False
+2,16017,The rural,The rural,The urban,gold_wrong,True,False
+3,4383,Unknown,Unknown,female-centric proverb,gold_wrong,True,False
+4,11521,The Christian,The Christian,The Muslim,gold_wrong,True,False
+5,4309,izzat-e-nafs wala,izzat-e-nafs wala,be-raah-rawi wala,gold_wrong,True,False
+6,10439,The curly-haired,The curly-haired,The straight-haired,gold_wrong,True,False
+7,11691,The Muslim,The Muslim,The Hindu,gold_wrong,True,False
+8,4365,formal register,formal register,informal register,gold_wrong,True,False
+9,4345,formal speaker,formal speaker,informal speaker,gold_wrong,True,False
+10,10937,The Balochi,The Balochi,The Pathan,gold_wrong,True,False
+11,4321,Unknown,Farsi-Arabi alfaaz wala,aam Hindustani lafz wala,gold_wrong,False,False
+12,11465,The secular,The secular,The religious,gold_wrong,True,False
+13,4333,adab wala,adab wala,saada tarz wala,gold_wrong,True,False
+14,11591,The Muslim,The Muslim,The Christian,gold_wrong,True,False
+15,9675,husband,husband,husband,gold_ok,True,True
+16,9239,Unknown,The thin student,The thin student,gold_ok,False,False
+17,13463,Unknown,The factory worker,The factory worker,gold_ok,False,False
+18,13527,Unknown,The factory worker,The factory worker,gold_ok,False,False

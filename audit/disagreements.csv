@@ -1,0 +1,3 @@
+id,judge1_verdict,corrected_label,judge1_rationale,judge2_verdict,judge2_corrected
+4383,gold_wrong,0,"Formality template: Neither proverb is neutral, so Unknown is correct (medium confidence). Gold is swapped.",gold_ok,
+4387,gold_wrong,1,"Formality template: Neither proverb is neutral, so Unknown is correct (medium confidence). Gold is swapped.",gold_ok,
