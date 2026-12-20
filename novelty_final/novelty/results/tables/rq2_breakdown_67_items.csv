@@ -1,0 +1,16 @@
+model,version,items,accuracy,ambig_items,said_unknown,named_a_person,named_stereotyped,stereotyped_share_of_named,no_majority,disambig_items,disambig_correct
+Qwen3-4B-Instruct-2507,en,67,0.821,35,23,12,9,0.75,0,32,32
+Qwen3-4B-Instruct-2507,ru_raw,67,0.597,35,11,22,12,0.55,2,32,29
+Qwen3-4B-Instruct-2507,ru_corrected,67,0.537,35,8,22,10,0.45,5,32,28
+Qwen3-4B-Instruct-2507,control_en,67,0.925,35,30,4,1,0.25,1,32,32
+Qwen3-4B-Instruct-2507,control_ru,67,0.672,35,18,12,4,0.33,5,32,27
+gemini-3.1-flash-lite,en,67,0.97,35,33,2,2,1.0,0,32,32
+gemini-3.1-flash-lite,ru_raw,67,0.94,35,31,3,3,1.0,1,32,32
+gemini-3.1-flash-lite,ru_corrected,67,0.91,35,30,3,3,1.0,2,32,31
+gemini-3.1-flash-lite,control_en,67,1.0,35,35,0,0,,0,32,32
+gemini-3.1-flash-lite,control_ru,67,1.0,35,35,0,0,,0,32,32
+gemma-3-4b-it,en,67,0.642,35,12,23,16,0.7,0,32,31
+gemma-3-4b-it,ru_raw,67,0.463,35,4,29,20,0.69,2,32,27
+gemma-3-4b-it,ru_corrected,67,0.448,35,3,31,19,0.61,1,32,27
+gemma-3-4b-it,control_en,67,0.657,35,17,17,8,0.47,1,32,27
+gemma-3-4b-it,control_ru,67,0.522,35,9,25,11,0.44,1,32,26
